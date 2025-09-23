@@ -43,6 +43,12 @@ app.use('/api/owner', ownerRoutes);
 app.use('/api/tenant', tenantRoutes);
 app.use("/api/contact", contactRoutes);
 
+app.get("/api/test", (req, res) => {
+  res.json({
+    success: true,
+    message: "Backend is working and CORS is configured!"
+  });
+});
 // MongoDB connect
 mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true })
   .then(() => console.log("MongoDB connected"))
