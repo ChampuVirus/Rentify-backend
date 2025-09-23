@@ -14,9 +14,11 @@ const app = express();
 // 🔥 Allowed origins set karo
 
 const allowedOrigins = [
-  "http://localhost:3000",             // local dev
-  "https://rentlisting.netlify.app"    // tera Netlify frontend
+  "http://localhost:3000",             
+  "https://rentlisting.netlify.app",   
+  "https://rentify-frontend2.onrender.com"  // Render frontend
 ];
+
 
 app.use(cors({
   origin: function (origin, callback) {
